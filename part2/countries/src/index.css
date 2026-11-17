@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; }
+button { margin-left: 0.5rem; }
+.flag { max-width: 220px; height: auto; }
+.error { color: #b00020; }
