@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: fullstackopen-phonebook
+    env: node
+    rootDir: part3/phonebook-backend
+    buildCommand: npm install && npm run build:ui
+    startCommand: npm start
+    envVars:
+      - key: MONGODB_URI
+        sync: false
